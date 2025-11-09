@@ -202,7 +202,7 @@ export const COURSES: Course[] = [
     students: 12450,
     duration: "40 hours",
     level: "beginner",
-    price: 49.99,
+    price: 5.99,
   },
   {
     id: "2",
@@ -214,7 +214,7 @@ export const COURSES: Course[] = [
     students: 8320,
     duration: "30 hours",
     level: "advanced",
-    price: 59.99,
+    price: 2.99,
   },
   {
     id: "3",
@@ -226,7 +226,7 @@ export const COURSES: Course[] = [
     students: 15680,
     duration: "50 hours",
     level: "intermediate",
-    price: 79.99,
+    price: 4.99,
   },
   {
     id: "4",
@@ -238,7 +238,7 @@ export const COURSES: Course[] = [
     students: 5230,
     duration: "45 hours",
     level: "advanced",
-    price: 89.99,
+    price: 8.99,
   },
   {
     id: "5",
@@ -250,7 +250,7 @@ export const COURSES: Course[] = [
     students: 9870,
     duration: "25 hours",
     level: "intermediate",
-    price: 39.99,
+    price: 6.99,
   },
 ]
 
